@@ -1,0 +1,82 @@
+<app-confetti-canvas />
+<app-floating-decor />
+
+<!-- Clean 3-Zone Top Bar -->
+<header
+  class="sticky top-0 z-40 border-b border-[#ECC6D4]/70 bg-[#FFF9F6]/90 backdrop-blur-md"
+>
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-8 px-5 py-3.5 sm:px-8">
+    <!-- Zone 1: Single-line Brand Wordmark -->
+    <a
+      href="#opening"
+      class="font-display text-xl font-semibold italic tracking-tight text-[#C83E6B] whitespace-nowrap shrink-0"
+    >
+      For Api
+    </a>
+
+    <!-- Zone 2: Concise Single-line Navigation Links -->
+    <nav
+      aria-label="Birthday sections"
+      class="hidden items-center gap-6 text-sm font-medium text-[#6E4E5E] md:flex"
+    >
+      <a
+        href="#opening"
+        class="transition-colors duration-150 hover:text-[#C83E6B] whitespace-nowrap shrink-0"
+      >
+        Surprise
+      </a>
+      <a
+        href="#teddies"
+        class="transition-colors duration-150 hover:text-[#C83E6B] whitespace-nowrap shrink-0"
+      >
+        Teddies
+      </a>
+      <a
+        href="#treat-challenge"
+        class="transition-colors duration-150 hover:text-[#C83E6B] whitespace-nowrap shrink-0"
+      >
+        Treat
+      </a>
+      <a
+        href="#wishes"
+        class="transition-colors duration-150 hover:text-[#C83E6B] whitespace-nowrap shrink-0"
+      >
+        Wishes
+      </a>
+      <a
+        href="#finale"
+        class="transition-colors duration-150 hover:text-[#C83E6B] whitespace-nowrap shrink-0"
+      >
+        Finale
+      </a>
+    </nav>
+
+    <!-- Zone 3: 1 Primary Action -->
+    <div class="flex items-center shrink-0">
+      <button
+        type="button"
+        (click)="launchConfetti()"
+        class="inline-flex min-h-[40px] cursor-pointer items-center gap-1.5 rounded-xl bg-[#C83E6B] px-4 py-2 text-xs font-semibold text-white shadow-xs transition-all duration-150 hover:bg-[#A62B54] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C83E6B] whitespace-nowrap shrink-0"
+      >
+        <mat-icon class="!text-[16px] !leading-none !w-4 !h-4">celebration</mat-icon>
+        <span>Throw Confetti</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="relative z-20">
+  <app-opening-hero />
+  <app-teddy-wonderland />
+  <app-treat-challenge />
+  <app-birthday-wishes />
+  <app-final-celebration />
+</main>
+
+<footer class="relative z-20 border-t border-[#ECC6D4]/70 bg-[#FFF9F6] py-8 text-center">
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <p class="font-display text-sm font-medium text-[#6E4E5E]">
+      Crafted with love &amp; sibling teasing exclusively for Api's Birthday 🎀
+    </p>
+  </div>
+</footer>

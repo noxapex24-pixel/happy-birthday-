@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday Api — Teddy Wonderland & Birthday Surprise",
+  "description": "A personalized, interactive birthday surprise website dedicated to Api with animated teddy bears, glowing birthday cake, wishes, and the birthday treat challenge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
